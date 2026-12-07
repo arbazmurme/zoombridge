@@ -45,7 +45,7 @@ export default function PrivacyPolicyPage() {
       />
 
       <InnerHero
-        badge="Privacy • Last updated: 7th Oct 2026"
+        badge="Privacy • Last updated: 7th Dec 2026"
         title="Privacy Policy"
         description="Welcome to the ZoomBridge Research Privacy Notice. This document explains how ZoomBridge Research collects, uses, and shares personal data, what your legal rights are, and how to exercise them."
         breadcrumbs={[{ label: "Privacy Policy" }]}
@@ -64,7 +64,7 @@ export default function PrivacyPolicyPage() {
               <span>Back to home</span>
             </Link>
             <div className="flex items-center gap-2 text-xs text-slate-500">
-              <span className="font-mono">Last updated: 7th Oct 2026</span>
+              <span className="font-mono">Last updated: 7th Dec 2026</span>
               <span>&bull;</span>
               <a href="mailto:info@wearezbr.com" className="text-blue-600 font-semibold hover:underline">
                 info@wearezbr.com

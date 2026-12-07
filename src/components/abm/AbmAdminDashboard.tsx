@@ -278,13 +278,13 @@ const JOB_TITLES = [
    EMAIL ASSETS TAB DATA
 ───────────────────────────────────────────── */
 const EMAIL_ASSETS = [
-  { id: 1, name: "Enterprise Decision Maker Intro", persona: "C-Suite / CMO", subject: "Connecting verified buyer intent to pipeline goals", openRate: 42.3, clickRate: 11.8, sent: 3842, created: "Oct 12, 2026", status: "Active" },
-  { id: 2, name: "VP Cloud Infrastructure Nurture", persona: "VP Engineering", subject: "How enterprise cloud teams validate 300% more pipeline", openRate: 38.7, clickRate: 9.4, sent: 2614, created: "Oct 20, 2026", status: "Active" },
+  { id: 1, name: "Enterprise Decision Maker Intro", persona: "C-Suite / CMO", subject: "Connecting verified buyer intent to pipeline goals", openRate: 42.3, clickRate: 11.8, sent: 3842, created: "Dec 12, 2026", status: "Active" },
+  { id: 2, name: "VP Cloud Infrastructure Nurture", persona: "VP Engineering", subject: "How enterprise cloud teams validate 300% more pipeline", openRate: 38.7, clickRate: 9.4, sent: 2614, created: "Dec 20, 2026", status: "Active" },
   { id: 3, name: "RevOps ROI Framework", persona: "RevOps Director", subject: "The 6-signal scoring model cutting CAC by 34%", openRate: 35.1, clickRate: 8.2, sent: 1983, created: "Nov 1, 2026", status: "Active" },
   { id: 4, name: "FinTech Compliance Outreach", persona: "Head of Compliance", subject: "Verified buyer intelligence for regulated industries", openRate: 29.6, clickRate: 6.9, sent: 1241, created: "Nov 5, 2026", status: "Active" },
   { id: 5, name: "ABM Pilot Invite — Tier A Accounts", persona: "VP Sales / CRO", subject: "50 highest-intent enterprise accounts — ready to activate", openRate: 48.2, clickRate: 14.6, sent: 847, created: "Nov 8, 2026", status: "Active" },
   { id: 6, name: "Cold Outbound — Procurement Buyer", persona: "Head of Procurement", subject: "Data-led pipeline expansion for procurement teams", openRate: 22.4, clickRate: 4.7, sent: 2109, created: "Sep 29, 2026", status: "Active" },
-  { id: 7, name: "Cybersecurity Account Warm-Up", persona: "CISO / Security Lead", subject: "Zero-trust posture meets verified B2B outreach strategy", openRate: 31.9, clickRate: 7.1, sent: 983, created: "Oct 15, 2026", status: "Active" },
+  { id: 7, name: "Cybersecurity Account Warm-Up", persona: "CISO / Security Lead", subject: "Zero-trust posture meets verified B2B outreach strategy", openRate: 31.9, clickRate: 7.1, sent: 983, created: "Dec 15, 2026", status: "Active" },
   { id: 8, name: "Re-Engagement — Dormant Tier B", persona: "Marketing / Ops", subject: "Refreshed account buying signals for Q4", openRate: 18.3, clickRate: 3.2, sent: 1587, created: "Nov 10, 2026", status: "Paused" },
 ];
 
